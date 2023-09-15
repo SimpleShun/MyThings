@@ -1,0 +1,17 @@
+<html>
+<head>
+	<title>MY Website</title>
+	<script src="https://unpkg.com/htmx.org@1.9.5" integrity="sha384-xcuj3WpfgjlKF+FXhSQFQ0ZNr39ln+hwjN3npfM9VBnUskLolQAcN80McRIVOPuO" crossorigin="anonymous"></script>
+
+</head>
+<body>
+	<div hx-target="this" hx-swap="outerHTML">
+		<div><label>First Name</label>: Joe</div>
+		<div><label>Last Name</label>: Blow</div>
+		<div><label>Email</label>: joe@blow.com</div>
+		<button hx-get="out.html" class="btn btn-primary">
+			Click To Edit
+		</button>
+	</div>							
+</body>
+</html>
