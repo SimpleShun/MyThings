@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //let name = prompt("Enter a name")
+        //document.write(name)
+        //let number = parseInt(prompt("Enter your age"))
+        //document.write(number)
+
+        var a = 0;
+        let usernum = parseInt(prompt("Enter a number"))
+        document.writeln("the number you entered is :",usernum)
+        for(i = 1 ; i <=usernum;i++){
+            if(usernum % i == 0){
+                a++;
+            }
+        }
+        if(a == 2){
+            document.writeln("It is prime number")
+        }
+        else{
+            document.writeln("its not a prime number")
+        }
+    </script>   
+</body>
+</html>
