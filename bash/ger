@@ -1,0 +1,11 @@
+#!/bin/bash
+now=$(date)
+curpath=$(pwd)
+myname="Rahul Gurung"
+echo $myname
+echo $curpath
+echo "The current date is $now"
+spd-say "Rahul Gurung"
+
+
+
