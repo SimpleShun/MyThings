@@ -1,0 +1,29 @@
+#!/bin/bash
+
+mynumber=100
+
+if [ $[$mynumber != 100] ]
+then
+ 	echo "The condition is true"
+else
+	echo "this condition is false"
+fi
+
+
+if [ -f myfile.jpg ]
+then
+	echo "it exists"
+else
+	touch myfile.jpg
+fi
+
+command=/usr/bin/htop
+if [ -f $command ]
+then
+	echo "it exists"
+else 
+	echo "Installing it right now"
+	sudo nala update && sudo nala install -y htop
+fi
+
+
