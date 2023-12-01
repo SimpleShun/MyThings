@@ -1,5 +1,6 @@
 #!/bin/bash
 
+spd-say "uwu"
 mynumber=100
 
 if [ $[$mynumber != 100] ]

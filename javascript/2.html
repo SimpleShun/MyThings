@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = []
+        for(let i = 0; i<5; i++)
+        {
+            arr.push(parseInt(prompt(`Enter a number number ${i}`)));
+        }
+        var b = parseInt(prompt("Enter 1 for less than, 2 for equal to and 3 for greater than"))
+        var q = parseInt(prompt("enter the number to compare to"))
+        switch(b){
+            case 1:
+                document.write(arr.filter((Element) => Element < q))
+                break;
+            case 2:
+                document.write(arr.filter((Element) => Element == q))
+                break;
+            case 3:
+                document.write(arr.filter((Element) => Element>q))
+                break;
+            default:
+                document.write("what the ...")
+                break;
+
+        }
+    </script>
+</body>
+</html>
