@@ -1,0 +1,12 @@
+#!/usr/bin/bash
+echo "Enter a number"
+spd-say "euta number hal sala"
+
+read number
+
+if [ $number -eq 1 ] 
+then {
+	echo "you entered one"
+	spd-say "1 halis sala"
+}
+fi
