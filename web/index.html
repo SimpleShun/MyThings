@@ -5,13 +5,8 @@
 
 </head>
 <body>
-	<div hx-target="this" hx-swap="outerHTML">
-		<div><label>First Name</label>: Joe</div>
-		<div><label>Last Name</label>: Blow</div>
-		<div><label>Email</label>: joe@blow.com</div>
-		<button hx-get="out.html" class="btn btn-primary">
-			Click To Edit
-		</button>
-	</div>							
+	<div hx-get="out.html" hx-trigger="click" hx-swap="outerHTML">
+		click me!!!!!!
+	</div>					
 </body>
 </html>
