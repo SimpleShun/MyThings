@@ -5,8 +5,14 @@
 
 </head>
 <body>
-	<div hx-get="out.html" hx-trigger="click" hx-swap="outerHTML">
-		click me!!!!!!
-	</div>					
+	 <div id="thedivtochange">
+		<div id="whomega" hx-get="out.html" hx-trigger="click" hx-swap="outerHTML" hx-target="#thedivtochange">
+			click me!!!!!! <br>
+			<img src="img/Untitled.jpg">
+		</div> <br>
+		<button hx-get="out.html" hx-swap="outerHTML" hx-target="#thedivtochange">
+			you can also click here for literally the same thing lol
+		</button>
+	 </div>				
 </body>
 </html>
