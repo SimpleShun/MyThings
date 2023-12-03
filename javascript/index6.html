@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let dat = new Date();
+        example(dat);
+        function example(Date){
+            var a = Date.getHours();
+            //document.write(Date.getHours());
+            //document.write(Date.getSeconds());
+            //document.write(Date.getMinuate());
+            document.writeln(`${Date.getHours()}, ${a},${Date.getFullYear()},${dat.getMonth()}`);
+        }
+
+        let car = [
+            price=120,
+            manufacturedate=1299,
+            price=2000000000,
+            function fnc(){
+                document.write(1919021323123123);
+            }
+        ];
+        sale();
+        function sale(object,prop){
+            const newcar = {...object};
+            delete newcar[prop];
+            return newcar;        
+        }
+        const value = sale(car,`price`);
+        console.log(value);
+        document.write(value);
+    </script>
+</body>
+</html>
