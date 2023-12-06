@@ -1,2 +1,2 @@
-let name = prompt("Enter your name")
-DOcument.write(name)
+let rahul = prompt("Enter your name")
+DOcument.write(rahul)
