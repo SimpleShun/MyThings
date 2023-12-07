@@ -1,3 +1,6 @@
 Functional_java/bin
 java/bin
 C/bin
+web/node_modules/
+web/package-lock.json
+web/package.json

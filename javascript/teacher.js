@@ -1,10 +1,11 @@
-let teachername = document.getElementById("teacher").value
+let teachername
 function handleSubmit(){
+  teachername = document.getElementById("teacher").value
   console.log(teachername)
   storedata(teachername)
 }
 
 function storedata(value){
-  let tempdata = JSON.stringify(value)
+  const tempdata = JSON.stringify(value)
   localStorage.setItem("TeacherName",tempdata)
 }
