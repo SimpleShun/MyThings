@@ -1,6 +1,13 @@
 *{
 	box-sizing: border-box;
 }
+.butt{
+	margin: 5px;
+	border-radius: 5px;
+	padding: 5px;
+	background-color: brown;
+	width: fit-content;
+}
 .topmost{
 	display: flex;
 	justify-content: center;
@@ -13,7 +20,7 @@
 } 
 
 .scale{
-	width: 30%;
+	width: 20%;
 }
 .theCol{
 	display: flex;
@@ -35,3 +42,5 @@ header,footer{
 body{
 	background-color:tan;
 }
+
+

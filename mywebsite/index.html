@@ -11,38 +11,30 @@
 		<header>
 			WELCOME TO MY WEBSITE!!
 		</header>
-		<div class="super">
 			<div class="topmost">
 				<div class="theCol scale">
-					<div hx-get="https://dog.ceo/api/breeds/image/random" hx-trigger="click">
-						<img src="img/" alt="Image Goes Here">
+					<div>
+						<img src="" alt="Image Goes Here">
 					</div>
-					<div class="theCol">
-						<h3>About Me</h3>
-						<p class="txtC">
-						Hello, My name is SimpleShun and i am fairly new to programming and this is my attempt at making a little website for me that represents me on the web (ofcourse excluding all the social media i use that does the same thing).
-						</p>
-						<h3>Hobby</h3>
-						<p>
-						I like Digital painting , and i enjoy it a lot though sadly i haven't been making any artworks lately for some reason even i can't seem to understand...
-						</p>
+					<div id="div1" hx-trigger="load" hx-swap="innerHTML" hx-get="about.html">
+						HTMX
 					</div>
 				</div>
-				<div class="theCol scale" id="swapme">
-					<div hx-trigger="click" hx-target="#swapme" hx-swap="inner.html" hx-get="swap.html">
-						<span>you can click me to enter text btw</span>
-						<div>
-							NAVIGATION	
+				<div class="theCol scale" style="background-color: aqua;">
+						<div  style="background-color: blueviolet;">
+							<img src="280081816_max.jpg" width="60%" height="60%"><br>
 						</div>	
-						<div class="theCol">
-							<a href="index.html">Home Page</a>	
-							<a href="">My Art Images</a>
+						<div class="theCol" style="background-color: blue;">
+							<span>NAVIGATION</span>
+							<div class="butt" hx-trigger="click" hx-target="#div1" hx-swap="innerHTML" hx-get="about.html">
+								About</div>
+							<div class="butt" hx-trigger="click" hx-target="#div1" hx-swap="innerHTML" hx-get="swap.html">
+								Art Gallery</div>
+							<h5>External links</h5>
 							<a href="https://github.com/SimpleShun">Github</a>
 						</div>
-					</div>
 				</div>
-			</div>	
-		</div>
+			</div>
 		<footer>
 		Thanks for visiting my page	
 		</footer>
