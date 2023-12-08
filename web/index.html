@@ -8,11 +8,14 @@
 	 <div id="thedivtochange">
 		<div id="whomega" hx-get="out.html" hx-trigger="click" hx-swap="outerHTML" hx-target="#thedivtochange">
 			click me!!!!!! <br>
-			<img src="img/Untitled.jpg">
+			<img id="image"  src="img/Untitled.jpg">
 		</div> <br>
 		<button hx-get="out.html" hx-swap="outerHTML" hx-target="#thedivtochange">
 			you can also click here for literally the same thing lol
 		</button>
+		<script src="js.js">
+		</script>
+		<button onclick="changeimg()">add img</button>	
 	 </div>				
 </body>
 </html>
