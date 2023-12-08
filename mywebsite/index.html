@@ -14,7 +14,7 @@
 		<div class="super">
 			<div class="topmost">
 				<div class="theCol scale">
-					<div class="">
+					<div hx-get="https://dog.ceo/api/breeds/image/random" hx-trigger="click">
 						<img src="img/" alt="Image Goes Here">
 					</div>
 					<div class="theCol">
@@ -28,14 +28,17 @@
 						</p>
 					</div>
 				</div>
-				<div class="theCol scale">
-					<div>
-					NAVIGATION	
-					</div>	
-					<div class="theCol">
-					<a href="">Home Page</a>	
-					<a href="">My Art Images</a>
-					<a href="">IDK</a>
+				<div class="theCol scale" id="swapme">
+					<div hx-trigger="click" hx-target="#swapme" hx-swap="inner.html" hx-get="swap.html">
+						<span>you can click me to enter text btw</span>
+						<div>
+							NAVIGATION	
+						</div>	
+						<div class="theCol">
+							<a href="index.html">Home Page</a>	
+							<a href="">My Art Images</a>
+							<a href="https://github.com/SimpleShun">Github</a>
+						</div>
 					</div>
 				</div>
 			</div>	
