@@ -1,6 +1,9 @@
 Functional_java/bin
 java/bin
 C/bin
-*/node_modules/
-*/package-lock.json
-*/package.json
+mywebsite/node_modules/
+mywebsite/package-lock.json
+mywebsite/package.json
+web/node_modules/
+web/package-lock.json
+web/package.json
