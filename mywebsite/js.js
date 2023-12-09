@@ -1,8 +1,10 @@
- const dog_url = "https://dog.ceo/api/breeds/image/random"
+const express = require('express')
+const app = express();
 
 
 async function func(){
-	 let doggoDiv = document.querySelector("#doggo");
+	const dog_url = "https://dog.ceo/api/breeds/image/random"
+	 const doggoDiv = document.querySelector("#doggo");
 	 const response =await fetch(dog_url);
 	 const dogData = await response.json();
 
@@ -10,3 +12,4 @@ async function func(){
  }
  func();
 
+app.get('/get_images',(res) =>{res.send(swap.html)})
