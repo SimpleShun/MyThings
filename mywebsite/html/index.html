@@ -5,7 +5,7 @@
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link href="css/style.css" rel="stylesheet">
-		<script src="https://unpkg.com/htmx.org@1.9.9" integrity="sha384-QFjmbokDn2DjBjq+fM+8LUIVrAgqcNW2s0PjAxHETgRn9l4fvX31ZxDxvwQnyMOX" crossorigin="anonymous"></script>
+		<script src="https://unpkg.com/htmx.org@1.9.9"></script>
 	</head>
 	<body>
 		<header>
@@ -14,7 +14,8 @@
 			<div class="topmost">
 				<div class="theCol scale">
 					<div>
-						<img src="" alt="Image Goes Here">
+						<p>click image for more Doggo!!</p>
+						<img hx-get="/doggo" hx-trigger="load" id="doggo" src="" alt="Here lies a image" width="100%" hx-on:click="func()">						<p>Random Doggo Images</p>
 					</div>
 					<div id="div1" hx-trigger="load" hx-swap="innerHTML" hx-get="about.html">
 						HTMX
@@ -29,6 +30,7 @@
 							<div class="butt" hx-trigger="click" hx-target="#div1" hx-swap="innerHTML" hx-get="about.html">
 								About</div>
 							<div class="butt" hx-select="#gall" hx-trigger="click" hx-target="#div1" hx-swap="innerHTML" hx-get="swap.html">
+							<div class="butt" hx-trigger="click" hx-target="#div1" hx-swap="innerHTML" hx-get="/get_images" hx-select="#huamulan">
 								Art Gallery</div>
 							<h5>External links</h5>
 							<a href="https://github.com/SimpleShun">Github</a>
@@ -38,8 +40,7 @@
 		<footer>
 		Thanks for visiting my page	
 		</footer>
-		<script src="js/js.js">
-			
+		<script src="../js/js.js">
 		</script>
 	</body>
 </html>
