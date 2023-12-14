@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="https://unpkg.com/htmx.org@1.9.9"></script>
+</head>
+<body>
+    <div hx-target=".main_content">
+        Who this for?<br>
+        <button hx-get="std.html"
+                hx-on:click="instantTable()"
+                hx-select=".student">STUDENT</button>
+        <button hx-get="std.html"
+                hx-select=".teacher">TEACHER</button>
+    </div>
+    <div style="margin: 5px;">FILL IN THE DATA BELOW</div>
+    <div class="main_content" 
+        hx-trigger="load"
+        hx-get="std.html"
+        hx-select=".student">
+        HTMX goes here!!!
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>

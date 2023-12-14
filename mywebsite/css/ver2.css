@@ -1,0 +1,15 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.navcol{
+    align-content: center;
+}
+#gal{
+    width: 50%;
+}

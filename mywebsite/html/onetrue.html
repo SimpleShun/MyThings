@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/ver2.css" rel="stylesheet" >
+    <title>SimpleShun ver2</title>
+    <script src="https://unpkg.com/htmx.org@1.9.9"></script>
+</head>
+<body>
+    <div class="container">
+        <div id="main" hx-get="about.html" hx-trigger="load" hx-select="#about" hx-swap="innerHTML">
+            HTMX adds a div here !!
+        </div>
+        <div>
+                <div>
+                    <img src="../280081816_max.jpg" width="20%" height="10%">
+                </div>	
+                <div class="navcol">
+                    <span>NAVIGATION</span>
+                    <div hx-get="about.html" hx-trigger="click" hx-target="#main" hx-swap="innerHTML" hx-select="#about">
+                        About
+                    </div>
+                    <div hx-get="about.html" hx-trigger="click" hx-target="#main" hx-swap="innerHTML" hx-select="#gal">
+                        Art Gallery
+                    </div>
+                    <h5>External links</h5>
+                    <a href="https://github.com/SimpleShun">Github</a>
+                </div>
+        </div>
+    </div>
+</body>
+</html>
